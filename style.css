@@ -1,0 +1,388 @@
+/* Google Font */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#081b29;
+color:#fff;
+}
+
+section{
+min-height:100vh;
+padding:100px 10%;
+}
+
+/* ================= NAVBAR ================= */
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:20px 10%;
+background:#051129;
+display:flex;
+justify-content:center;
+z-index:1000;
+}
+
+nav{
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:30px;
+font-weight:700;
+color:#0ef;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:30px;
+}
+
+nav ul li a{
+color:#fff;
+text-decoration:none;
+font-size:18px;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#0ef;
+}
+
+/* ================= HOME ================= */
+
+.home{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10rem 9% 2rem;
+}
+.home-content{
+max-width:600px;
+}
+
+.home-content h3{
+font-size:30px;
+}
+
+.home-content h1{
+font-size:60px;
+color:#0ef;
+margin:10px 0;
+}
+
+.home-content p{
+line-height:1.8;
+margin:20px 0;
+}
+
+.home-img img{
+    width: 420px;
+    height: 420px;
+    border-radius: 50%;
+    border: 6px solid #0ef;
+    box-shadow: 0 0 35px #0ef;
+
+    object-fit: contain;      /* poori image show hogi */
+    background: #081b29;
+    padding: 8px;
+}
+/* ================= BUTTON ================= */
+
+.btn{
+display:inline-block;
+padding:12px 30px;
+background:#0ef;
+color:#081b29;
+text-decoration:none;
+font-weight:600;
+border-radius:40px;
+margin-top:20px;
+transition:.4s;
+}
+
+.btn:hover{
+box-shadow:0 0 20px #0ef;
+transform:translateY(-5px);
+}
+
+/* ================= SOCIAL ICONS ================= */
+
+.social-media{
+margin:25px 0;
+}
+
+.social-media a{
+display:inline-flex;
+justify-content:center;
+align-items:center;
+width:45px;
+height:45px;
+border:2px solid #0ef;
+border-radius:50%;
+margin-right:15px;
+color:#0ef;
+font-size:20px;
+text-decoration:none;
+transition:.4s;
+}
+
+.social-media a:hover{
+background:#0ef;
+color:#081b29;
+box-shadow:0 0 20px #0ef;
+}
+.social-icons a{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+/* ================= ABOUT ================= */
+
+.about{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:70px;
+}
+
+.about-img img{
+    width: 420px;
+    height: 420px;
+    border-radius: 50%;
+    border: 6px solid #0ef;
+    box-shadow: 0 0 35px #0ef;
+
+    object-fit: contain;      /* poori image show hogi */
+    background: #081b29;
+    padding: 8px;
+}
+
+
+
+.about-content h2{
+font-size:45px;
+margin-bottom:20px;
+}
+
+.about-content h2 span{
+color:#0ef;
+}
+
+.about-content h3{
+color:#0ef;
+margin-bottom:15px;
+}
+
+.about-content p{
+line-height:1.8;
+margin-bottom:15px;
+}
+
+.about-details p{
+margin:10px 0;
+}
+
+/* ================= SKILLS ================= */
+
+.heading{
+text-align:center;
+font-size:45px;
+margin-bottom:50px;
+}
+
+.heading span{
+color:#0ef;
+}
+
+.skills-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.skill-box{
+background:#112e42;
+padding:30px;
+border-radius:20px;
+text-align:center;
+transition:.4s;
+}
+
+.skill-box:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px #0ef;
+}
+
+.skill-box i{
+font-size:50px;
+color:#0ef;
+margin-bottom:15px;
+}
+
+.skill-box h3{
+margin-bottom:10px;
+}
+/* ================= PROJECTS ================= */
+
+.projects{
+    padding:100px 10%;
+}
+
+.projects-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.project-box{
+    position:relative;
+    overflow:hidden;
+    border-radius:20px;
+    background:#112e42;
+}
+
+.project-box img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    display:block;
+}
+
+.project-layer{
+    padding:20px;
+    text-align:center;
+}
+
+.project-layer h4{
+    color:#0ef;
+    font-size:24px;
+    margin-bottom:10px;
+}
+
+.project-layer p{
+    margin-bottom:20px;
+    line-height:1.6;
+}
+
+.project-layer a{
+    color:#0ef;
+    font-size:22px;
+    text-decoration:none;
+}
+
+/* ================= CONTACT ================= */
+
+.contact{
+    padding:100px 10%;
+}
+
+.contact-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.contact-box{
+    background:#112e42;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    transition:.4s;
+}
+
+.contact-box:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px #0ef;
+}
+
+.contact-box i{
+    font-size:40px;
+    color:#0ef;
+    margin-bottom:15px;
+}
+
+.contact-box h3{
+    margin-bottom:10px;
+}
+
+.contact-box a{
+    color:white;
+    text-decoration:none;
+}
+
+.contact-box a:hover{
+    color:#0ef;
+}
+
+/* ================= FOOTER ================= */
+
+.footer{
+    background:#051129;
+    text-align:center;
+    padding:20px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:768px){
+
+.home,
+.about{
+    flex-direction:column;
+    text-align:center;
+}
+
+.home-img img,
+.about-img img{
+    width:250px;
+    height:250px;
+}
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    margin-top:15px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+nav ul li{
+    margin:10px;
+}
+
+.home-content h1{
+    font-size:42px;
+}
+
+.heading{
+    font-size:36px;
+}
+
+}
+.active{
+    color:#0ef;
+}
