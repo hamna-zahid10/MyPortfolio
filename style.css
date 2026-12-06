@@ -102,7 +102,7 @@ margin:20px 0;
     border: 6px solid #0ef;
     box-shadow: 0 0 35px #0ef;
 
-    object-fit: contain;      /* poori image show hogi */
+    object-fit: contain;      
     background: #081b29;
     padding: 8px;
 }
